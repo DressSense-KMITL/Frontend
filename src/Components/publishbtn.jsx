@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 
-const PUBLISH_TOPIC = "dresssense/24ec4a309b3c/"; // ✅ Topic MQTT
+const PUBLISH_TOPIC = "dresssense/543204336d40/"; // ✅ Topic MQTT
 
 const Pubbtn = ({ client, topic, status }) => {
 

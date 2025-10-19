@@ -3,13 +3,13 @@ import mqtt from "mqtt";
 import { data } from "react-router";
 import Pubbtn from "./publishbtn";
 
-const mac_dresssense = "24ec4a309b3c";
+const mac_dresssense = "543204336d40";
 // ✅ เปลี่ยนเป็นค่าจริงจาก HiveMQ Cloud
 const MQTT_BROKER = "ws://ws.dresssense.in.th/mqtt";
 const MQTT_USERNAME = "dresssense"; // ใส่ Username ที่สมัคร
 const MQTT_PASSWORD = "dresssense"; // ใส่ Password ที่สมัคร
-const TOPIC = "dresssense/24ec4a309b3c/+/stat_t";
-const PUBLISH_TOPIC = "dresssense/24ec4a309b3c/"; // ส่งข้อมูล
+const TOPIC = "dresssense/543204336d40/+/stat_t";
+const PUBLISH_TOPIC = "dresssense/543204336d40/"; // ส่งข้อมูล
 
 let client; // เก็บ MQTT client
 var messageData;

@@ -14,6 +14,7 @@ function Dashboard() {
   const storedDevices = JSON.parse(localStorage.getItem("devices")) || [];
   const messageData = JSON.parse(localStorage.getItem("mqttMessage") || "{}");
   console.log(messageData.pm1); // ใช้ messageData ในโค้ดอื่นๆ ได้เลย
+  console.log(messageData);
   // const Options = [
   //   { label: "Device 1", value: 1 },
   //   { label: "Device 2", value: 2 },
@@ -112,7 +113,7 @@ function Dashboard() {
             <PMchartComponent PMdata={ThisDevice.PMdata} />
           </div>
 
-          <div
+          {/* <div
             className="col-span-1 row-span-1 rounded-xl bg-slate-900 grid place-items-center overflow-hidden
                                 drop-shadow-md transition-all"
           >
@@ -121,7 +122,7 @@ function Dashboard() {
             </h4>
 
             <TempChartComponent temperatureData={ThisDevice.temperatureData} />
-          </div>
+          </div> */}
 
           <div
             className="col-span-1 row-span-1 rounded-xl bg-slate-900 flex justify-center items-center overflow-hidden
@@ -146,7 +147,7 @@ function Dashboard() {
             </div> */}
           </div>
 
-          <div
+          {/* <div
             className="col-span-1 row-span-1 rounded-xl bg-slate-900 grid place-items-center overflow-hidden
                                 drop-shadow-md transition-all"
           >
@@ -154,7 +155,7 @@ function Dashboard() {
               Humidity Level
             </h4>
             <HumiChartComponent humidityData={ThisDevice.humidityData} />
-          </div>
+          </div> */}
 
           <div
             href="#"
